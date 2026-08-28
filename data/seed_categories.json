@@ -1,0 +1,22 @@
+[
+    {
+        "url": "https://ru.wikipedia.org/wiki/Категория:Языки_России",
+        "genre": "linguistics"
+    },
+    {
+        "url": "https://ru.wikipedia.org/wiki/Категория:История_России",
+        "genre": "history"
+    },
+    {
+        "url": "https://ru.wikipedia.org/wiki/Категория:Физическая_география",
+        "genre": "geography"
+    },
+    {
+        "url": "https://ru.wikipedia.org/wiki/Категория:Химия",
+        "genre": "science"
+    },
+    {
+        "url": "https://ru.wikipedia.org/wiki/Категория:Романы_на_русском_языке",
+        "genre": "literature"
+    }
+]
